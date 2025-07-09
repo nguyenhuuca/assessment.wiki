@@ -296,7 +296,6 @@ Giả sử bạn có các package:
 
 ---
 
-Bạn có thể copy file này vào wiki. Nếu cần công thức Latex, biểu đồ mẫu, hoặc template Markdown mở rộng, mình hỗ trợ tiếp!
 
 [1]: https://stackoverflow.com/questions/1031135/what-is-abstractness-vs-instability-graph?utm_source=chatgpt.com "What is Abstractness vs. Instability Graph? - Stack Overflow"
 [2]: https://en.wikipedia.org/wiki/Software_package_metrics?utm_source=chatgpt.com "Software package metrics"
