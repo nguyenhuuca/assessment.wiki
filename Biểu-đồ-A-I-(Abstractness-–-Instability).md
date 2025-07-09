@@ -153,7 +153,7 @@ Zone hiệu quả | Gần đường Main Sequence, phù hợp với chức năng
 <p><strong>Lưu ý</strong>: Các chỉ số này phù hợp áp dụng cho thiết kế hệ thống OOP theo kiến trúc module/package, không thích hợp dùng cho Functional Programming, nơi abstractness cần được định nghĩa lại.</p>
 </blockquote>
 <hr>
-<p>Bạn có thể copy file này vào wiki. Nếu cần công thức Latex, biểu đồ mẫu, hoặc template Markdown mở rộng, mình hỗ trợ tiếp!</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>Dưới đây là phiên bản *Markdown* tiếng Việt cho wiki Git của bạn về **A/I Chart (Abstractness và Instability)**, có tổng hợp kiến thức từ Uncle Bob và các nguồn học thuật:
 
