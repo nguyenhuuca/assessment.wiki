@@ -14,6 +14,9 @@ DSM được biểu diễn dưới dạng ma trận vuông, với các hàng và
 
 Dưới đây là hướng dẫn chi tiết để đọc và hiểu ma trận DSM trong IntelliJ IDEA:
 
+<img width="1095" height="619" alt="image" src="https://github.com/user-attachments/assets/16529103-3cd2-4631-8e0a-af567f7ee638" />
+
+
 ### 1. Cấu trúc của DSM
 - **Hàng và cột**: Mỗi hàng và cột đại diện cho một thành phần (module, package, hoặc class). Thứ tự của chúng giống nhau ở cả hàng và cột.
 - **Ô giao nhau**: Giá trị trong ô tại giao điểm của hàng `i` và cột `j` cho biết số lượng phụ thuộc của thành phần `i` vào thành phần `j`. Ví dụ, số 3 nghĩa là thành phần `i` sử dụng 3 thành phần từ `j` (như phương thức, biến).
