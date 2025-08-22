@@ -46,9 +46,6 @@ $$
 
 ---
 
-Bạn có muốn mình minh họa thêm **biểu đồ quan hệ L–λ–W** (concurrency tăng thế nào khi tăng TPS hoặc latency) để bạn dễ hình dung không?
-
-
 
 Dưới Đây là biểu đồ minh họa **Little’s Law**:
 
